@@ -1,0 +1,30 @@
+{
+	"constants": {
+		"G": 6.6743e-11
+	},
+	"simulation": {
+		"t": 4720000,
+		"dt": 1800,
+		"fps": 120
+	},
+	"data": {
+		"body1": {
+			"mass": 5.9722e24,
+			"x": -4.412e6,
+			"y": 0,
+			"z": 0,
+			"velocity_x": 0,
+			"velocity_y": -13.15,
+			"velocity_z": 0
+		},
+		"body2": {
+			"mass": 7.342e22,
+			"x": 3.58884e8,
+			"y": 0,
+			"z": 0,
+			"velocity_x": 0,
+			"velocity_y": 1069.28,
+			"velocity_z": 0
+		}
+	}
+}
