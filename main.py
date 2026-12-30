@@ -19,7 +19,8 @@ class Planet:
     def step(self, dt):
         pass
     
-
+    
+    
 class Modelling:
     def __init__(self, m1, m2, x1, y1, v1x, v1y, x2, y2, v2x, v2y):
         self.planet1 = Planet(m1, x1, y1, v1x, v1y)
